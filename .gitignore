@@ -1,0 +1,24 @@
+# Data mentah & hasil log (cegah PII dan file besar masuk repositori publik)
+data/
+logs/
+*.csv
+*.zip
+*.log
+
+# Konfigurasi lokal & kredensial
+.env
+.env.*
+!.env.example
+
+# Python environment & cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Editor & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
